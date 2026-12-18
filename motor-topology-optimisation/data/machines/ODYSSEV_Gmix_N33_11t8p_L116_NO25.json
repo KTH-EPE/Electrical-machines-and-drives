@@ -1,0 +1,2840 @@
+{
+  "__class__": "MachineIPMSM",
+  "__save_date__": "2026_11_16 18h47min00s ",
+  "__version__": "pyleecan_1.5.2",
+  "desc": "Jansson (2023) Gmix rebuilt from Ch.5 parametrisation, scaled kr=1.0706 to Ds=235 mm, L=120.9 mm (ka=0.8481), rewound 18->48 turns/phase (Ntcoil=2, Npcp=1) for 1200 V, round wire fill 0.40. Scaling-law estimate only.",
+  "frame": {
+    "Lfra": 0.35,
+    "Rext": 0.2,
+    "Rint": 0.2,
+    "__class__": "Frame",
+    "mat_type": {
+      "HT": {
+        "Cp": 1,
+        "__class__": "MatHT",
+        "alpha": 0,
+        "lambda_x": 1,
+        "lambda_y": 1,
+        "lambda_z": 1
+      },
+      "__class__": "Material",
+      "desc": "Material description",
+      "eco": {
+        "__class__": "MatEconomical",
+        "cost_unit": 0.127,
+        "unit_name": "$"
+      },
+      "elec": {
+        "__class__": "MatElectrical",
+        "alpha": 0,
+        "epsr": 1,
+        "rho": 0
+      },
+      "is_isotropic": false,
+      "mag": {
+        "BH_curve": {
+          "__class__": "ImportMatrix",
+          "is_transpose": false
+        },
+        "Brm20": 0,
+        "LossData": {
+          "__class__": "ImportMatrix",
+          "is_transpose": false
+        },
+        "ModelBH": {
+          "Bmax": 2.31,
+          "Hmax": null,
+          "__class__": "ModelBH",
+          "delta": 100
+        },
+        "Wlam": 0,
+        "__class__": "MatMagnetics",
+        "alpha_Br": 0,
+        "is_BH_extrapolate": false,
+        "mur_lin": 1
+      },
+      "name": "Material",
+      "path": "",
+      "struct": {
+        "Ex": 215000000000.0,
+        "Ey": 215000000000.0,
+        "Ez": 80000000000,
+        "Gxy": 0,
+        "Gxz": 2000000000,
+        "Gyz": 2000000000,
+        "__class__": "MatStructural",
+        "nu_xy": 0.3,
+        "nu_xz": 0.03,
+        "nu_yz": 0.03,
+        "rho": 7650
+      }
+    }
+  },
+  "logger_name": "Pyleecan.Machine",
+  "name": "ODYSSEV_Gmix_N33_11t8p_L116_NO25",
+  "rotor": {
+    "Kf1": 0.95,
+    "L1": 0.116,
+    "Nrvd": 0,
+    "Rext": 0.08089803554724041,
+    "Rint": 0.0325,
+    "Wrvd": 0,
+    "__class__": "LamHole",
+    "axial_vent": [],
+    "bore": null,
+    "hole": [
+      {
+        "Alpha0": 0,
+        "Zh": 8,
+        "__class__": "HoleUD",
+        "magnet_dict": {
+          "magnet_0": {
+            "Lmag": 0.116,
+            "Nseg": 1,
+            "__class__": "Magnet",
+            "mat_type": {
+              "HT": {
+                "Cp": 1,
+                "__class__": "MatHT",
+                "alpha": 0,
+                "lambda_x": 1,
+                "lambda_y": 1,
+                "lambda_z": 1
+              },
+              "__class__": "Material",
+              "desc": "Material description",
+              "eco": {
+                "__class__": "MatEconomical",
+                "cost_unit": 0.127,
+                "unit_name": "$"
+              },
+              "elec": {
+                "__class__": "MatElectrical",
+                "alpha": 0,
+                "epsr": 1,
+                "rho": 1.3325000766187544e-06
+              },
+              "is_isotropic": true,
+              "mag": {
+                "BH_curve": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "Brm20": 1.1823733271755525,
+                "LossData": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "ModelBH": {
+                  "Bmax": 2.31,
+                  "Hmax": null,
+                  "__class__": "ModelBH",
+                  "delta": 100
+                },
+                "Wlam": 0,
+                "__class__": "MatMagnetics",
+                "alpha_Br": 0.0,
+                "is_BH_extrapolate": false,
+                "mur_lin": 1.0428
+              },
+              "name": "NMF-37F_70C",
+              "path": "",
+              "struct": {
+                "Ex": 215000000000.0,
+                "Ey": 215000000000.0,
+                "Ez": 80000000000,
+                "Gxy": 0,
+                "Gxz": 2000000000,
+                "Gyz": 2000000000,
+                "__class__": "MatStructural",
+                "nu_xy": 0.3,
+                "nu_xz": 0.03,
+                "nu_yz": 0.03,
+                "rho": 7500
+              }
+            },
+            "type_magnetization": 1
+          },
+          "magnet_1": {
+            "Lmag": 0.116,
+            "Nseg": 1,
+            "__class__": "Magnet",
+            "mat_type": {
+              "HT": {
+                "Cp": 1,
+                "__class__": "MatHT",
+                "alpha": 0,
+                "lambda_x": 1,
+                "lambda_y": 1,
+                "lambda_z": 1
+              },
+              "__class__": "Material",
+              "desc": "Material description",
+              "eco": {
+                "__class__": "MatEconomical",
+                "cost_unit": 0.127,
+                "unit_name": "$"
+              },
+              "elec": {
+                "__class__": "MatElectrical",
+                "alpha": 0,
+                "epsr": 1,
+                "rho": 1.3325000766187544e-06
+              },
+              "is_isotropic": true,
+              "mag": {
+                "BH_curve": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "Brm20": 1.1823733271755525,
+                "LossData": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "ModelBH": {
+                  "Bmax": 2.31,
+                  "Hmax": null,
+                  "__class__": "ModelBH",
+                  "delta": 100
+                },
+                "Wlam": 0,
+                "__class__": "MatMagnetics",
+                "alpha_Br": 0.0,
+                "is_BH_extrapolate": false,
+                "mur_lin": 1.0428
+              },
+              "name": "NMF-37F_70C",
+              "path": "",
+              "struct": {
+                "Ex": 215000000000.0,
+                "Ey": 215000000000.0,
+                "Ez": 80000000000,
+                "Gxy": 0,
+                "Gxz": 2000000000,
+                "Gyz": 2000000000,
+                "__class__": "MatStructural",
+                "nu_xy": 0.3,
+                "nu_xz": 0.03,
+                "nu_yz": 0.03,
+                "rho": 7500
+              }
+            },
+            "type_magnetization": 1
+          }
+        },
+        "magnetization_dict_offset": {
+          "magnet_0": -0.24926190527485012,
+          "magnet_1": 0.24926190527485012
+        },
+        "mat_void": {
+          "HT": {
+            "Cp": 1,
+            "__class__": "MatHT",
+            "alpha": 0,
+            "lambda_x": 1,
+            "lambda_y": 1,
+            "lambda_z": 1
+          },
+          "__class__": "Material",
+          "desc": "Material description",
+          "eco": {
+            "__class__": "MatEconomical",
+            "cost_unit": 0.127,
+            "unit_name": "$"
+          },
+          "elec": {
+            "__class__": "MatElectrical",
+            "alpha": 0,
+            "epsr": 1,
+            "rho": 0
+          },
+          "is_isotropic": false,
+          "mag": {
+            "BH_curve": {
+              "__class__": "ImportMatrix",
+              "is_transpose": false
+            },
+            "Brm20": 0,
+            "LossData": {
+              "__class__": "ImportMatrix",
+              "is_transpose": false
+            },
+            "ModelBH": {
+              "Bmax": 2.31,
+              "Hmax": null,
+              "__class__": "ModelBH",
+              "delta": 100
+            },
+            "Wlam": 0,
+            "__class__": "MatMagnetics",
+            "alpha_Br": 0,
+            "is_BH_extrapolate": false,
+            "mur_lin": 1
+          },
+          "name": "Material",
+          "path": "",
+          "struct": {
+            "Ex": 215000000000.0,
+            "Ey": 215000000000.0,
+            "Ez": 80000000000,
+            "Gxy": 0,
+            "Gxz": 2000000000,
+            "Gyz": 2000000000,
+            "__class__": "MatStructural",
+            "nu_xy": 0.3,
+            "nu_xz": 0.03,
+            "nu_yz": 0.03,
+            "rho": 7650
+          }
+        },
+        "name": "outer_V",
+        "surf_list": [
+          {
+            "__class__": "SurfLine",
+            "label": "HoleMag",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.07553098752351223+0.002024488023901338j)",
+                "end": "(0.07819324601402745+0.012482933504719552j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07819324601402745+0.012482933504719552j)",
+                "end": "(0.07549403347424656+0.013170033850073619j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07549403347424656+0.013170033850073619j)",
+                "end": "(0.07283177498373133+0.002711588369255403j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07283177498373133+0.002711588369255403j)",
+                "end": "(0.07553098752351223+0.002024488023901338j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07551251049887939+0.007597260936987478j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.07515554081331136+0.0005495790458372313j)",
+                "end": "(0.07553098752351223+0.002024488023901338j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07553098752351223+0.002024488023901338j)",
+                "end": "(0.07283177498373133+0.002711588369255403j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07283177498373133+0.002711588369255403j)",
+                "end": "(0.07228142286033022+0.0005495790458372313j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07228142286033022+0.0005495790458372313j)",
+                "end": "(0.07515554081331136+0.0005495790458372313j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07394993154522128+0.001458808621207801j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.07819324601402745+0.01248293350471955j)",
+                "end": "(0.07856869272422833+0.013957842482783662j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07856869272422833+0.013957842482783662j)",
+                "end": "(0.07586948018444743+0.014644942828137726j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07586948018444743+0.014644942828137726j)",
+                "end": "(0.07549403347424656+0.013170033850073619j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07549403347424656+0.013170033850073619j)",
+                "end": "(0.07819324601402745+0.01248293350471955j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07703136309923744+0.01356393816642864j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleMag",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.07283177498373133-0.002711588369255403j)",
+                "end": "(0.07549403347424656-0.013170033850073619j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07549403347424656-0.013170033850073619j)",
+                "end": "(0.07819324601402745-0.012482933504719552j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07819324601402745-0.012482933504719552j)",
+                "end": "(0.07553098752351223-0.002024488023901338j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07553098752351223-0.002024488023901338j)",
+                "end": "(0.07283177498373133-0.002711588369255403j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07551251049887939-0.007597260936987478j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.07228142286033022-0.0005495790458372313j)",
+                "end": "(0.07283177498373133-0.002711588369255403j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07283177498373133-0.002711588369255403j)",
+                "end": "(0.07553098752351223-0.002024488023901338j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07553098752351223-0.002024488023901338j)",
+                "end": "(0.07515554081331136-0.0005495790458372313j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07515554081331136-0.0005495790458372313j)",
+                "end": "(0.07228142286033022-0.0005495790458372313j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07394993154522128-0.001458808621207801j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.07549403347424656-0.013170033850073619j)",
+                "end": "(0.07586948018444743-0.014644942828137726j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07586948018444743-0.014644942828137726j)",
+                "end": "(0.07856869272422833-0.013957842482783662j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07856869272422833-0.013957842482783662j)",
+                "end": "(0.07819324601402745-0.01248293350471955j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07819324601402745-0.01248293350471955j)",
+                "end": "(0.07549403347424656-0.013170033850073619j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07703136309923744-0.01356393816642864j)"
+          }
+        ]
+      },
+      {
+        "Alpha0": 0,
+        "Zh": 8,
+        "__class__": "HoleUD",
+        "magnet_dict": {
+          "magnet_0": {
+            "Lmag": 0.116,
+            "Nseg": 1,
+            "__class__": "Magnet",
+            "mat_type": {
+              "HT": {
+                "Cp": 1,
+                "__class__": "MatHT",
+                "alpha": 0,
+                "lambda_x": 1,
+                "lambda_y": 1,
+                "lambda_z": 1
+              },
+              "__class__": "Material",
+              "desc": "Material description",
+              "eco": {
+                "__class__": "MatEconomical",
+                "cost_unit": 0.127,
+                "unit_name": "$"
+              },
+              "elec": {
+                "__class__": "MatElectrical",
+                "alpha": 0,
+                "epsr": 1,
+                "rho": 1.3325000766187544e-06
+              },
+              "is_isotropic": true,
+              "mag": {
+                "BH_curve": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "Brm20": 1.1823733271755525,
+                "LossData": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "ModelBH": {
+                  "Bmax": 2.31,
+                  "Hmax": null,
+                  "__class__": "ModelBH",
+                  "delta": 100
+                },
+                "Wlam": 0,
+                "__class__": "MatMagnetics",
+                "alpha_Br": 0.0,
+                "is_BH_extrapolate": false,
+                "mur_lin": 1.0428
+              },
+              "name": "NMF-37F_70C",
+              "path": "",
+              "struct": {
+                "Ex": 215000000000.0,
+                "Ey": 215000000000.0,
+                "Ez": 80000000000,
+                "Gxy": 0,
+                "Gxz": 2000000000,
+                "Gyz": 2000000000,
+                "__class__": "MatStructural",
+                "nu_xy": 0.3,
+                "nu_xz": 0.03,
+                "nu_yz": 0.03,
+                "rho": 7500
+              }
+            },
+            "type_magnetization": 1
+          },
+          "magnet_1": {
+            "Lmag": 0.116,
+            "Nseg": 1,
+            "__class__": "Magnet",
+            "mat_type": {
+              "HT": {
+                "Cp": 1,
+                "__class__": "MatHT",
+                "alpha": 0,
+                "lambda_x": 1,
+                "lambda_y": 1,
+                "lambda_z": 1
+              },
+              "__class__": "Material",
+              "desc": "Material description",
+              "eco": {
+                "__class__": "MatEconomical",
+                "cost_unit": 0.127,
+                "unit_name": "$"
+              },
+              "elec": {
+                "__class__": "MatElectrical",
+                "alpha": 0,
+                "epsr": 1,
+                "rho": 1.3325000766187544e-06
+              },
+              "is_isotropic": true,
+              "mag": {
+                "BH_curve": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "Brm20": 1.1823733271755525,
+                "LossData": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "ModelBH": {
+                  "Bmax": 2.31,
+                  "Hmax": null,
+                  "__class__": "ModelBH",
+                  "delta": 100
+                },
+                "Wlam": 0,
+                "__class__": "MatMagnetics",
+                "alpha_Br": 0.0,
+                "is_BH_extrapolate": false,
+                "mur_lin": 1.0428
+              },
+              "name": "NMF-37F_70C",
+              "path": "",
+              "struct": {
+                "Ex": 215000000000.0,
+                "Ey": 215000000000.0,
+                "Ez": 80000000000,
+                "Gxy": 0,
+                "Gxz": 2000000000,
+                "Gyz": 2000000000,
+                "__class__": "MatStructural",
+                "nu_xy": 0.3,
+                "nu_xz": 0.03,
+                "nu_yz": 0.03,
+                "rho": 7500
+              }
+            },
+            "type_magnetization": 1
+          },
+          "magnet_2": {
+            "Lmag": 0.116,
+            "Nseg": 1,
+            "__class__": "Magnet",
+            "mat_type": {
+              "HT": {
+                "Cp": 1,
+                "__class__": "MatHT",
+                "alpha": 0,
+                "lambda_x": 1,
+                "lambda_y": 1,
+                "lambda_z": 1
+              },
+              "__class__": "Material",
+              "desc": "Material description",
+              "eco": {
+                "__class__": "MatEconomical",
+                "cost_unit": 0.127,
+                "unit_name": "$"
+              },
+              "elec": {
+                "__class__": "MatElectrical",
+                "alpha": 0,
+                "epsr": 1,
+                "rho": 1.3325000766187544e-06
+              },
+              "is_isotropic": true,
+              "mag": {
+                "BH_curve": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "Brm20": 1.1823733271755525,
+                "LossData": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "ModelBH": {
+                  "Bmax": 2.31,
+                  "Hmax": null,
+                  "__class__": "ModelBH",
+                  "delta": 100
+                },
+                "Wlam": 0,
+                "__class__": "MatMagnetics",
+                "alpha_Br": 0.0,
+                "is_BH_extrapolate": false,
+                "mur_lin": 1.0428
+              },
+              "name": "NMF-37F_70C",
+              "path": "",
+              "struct": {
+                "Ex": 215000000000.0,
+                "Ey": 215000000000.0,
+                "Ez": 80000000000,
+                "Gxy": 0,
+                "Gxz": 2000000000,
+                "Gyz": 2000000000,
+                "__class__": "MatStructural",
+                "nu_xy": 0.3,
+                "nu_xz": 0.03,
+                "nu_yz": 0.03,
+                "rho": 7500
+              }
+            },
+            "type_magnetization": 1
+          },
+          "magnet_3": {
+            "Lmag": 0.116,
+            "Nseg": 1,
+            "__class__": "Magnet",
+            "mat_type": {
+              "HT": {
+                "Cp": 1,
+                "__class__": "MatHT",
+                "alpha": 0,
+                "lambda_x": 1,
+                "lambda_y": 1,
+                "lambda_z": 1
+              },
+              "__class__": "Material",
+              "desc": "Material description",
+              "eco": {
+                "__class__": "MatEconomical",
+                "cost_unit": 0.127,
+                "unit_name": "$"
+              },
+              "elec": {
+                "__class__": "MatElectrical",
+                "alpha": 0,
+                "epsr": 1,
+                "rho": 1.3325000766187544e-06
+              },
+              "is_isotropic": true,
+              "mag": {
+                "BH_curve": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "Brm20": 1.1823733271755525,
+                "LossData": {
+                  "__class__": "ImportMatrix",
+                  "is_transpose": false
+                },
+                "ModelBH": {
+                  "Bmax": 2.31,
+                  "Hmax": null,
+                  "__class__": "ModelBH",
+                  "delta": 100
+                },
+                "Wlam": 0,
+                "__class__": "MatMagnetics",
+                "alpha_Br": 0.0,
+                "is_BH_extrapolate": false,
+                "mur_lin": 1.0428
+              },
+              "name": "NMF-37F_70C",
+              "path": "",
+              "struct": {
+                "Ex": 215000000000.0,
+                "Ey": 215000000000.0,
+                "Ez": 80000000000,
+                "Gxy": 0,
+                "Gxz": 2000000000,
+                "Gyz": 2000000000,
+                "__class__": "MatStructural",
+                "nu_xy": 0.3,
+                "nu_xz": 0.03,
+                "nu_yz": 0.03,
+                "rho": 7500
+              }
+            },
+            "type_magnetization": 1
+          }
+        },
+        "magnetization_dict_offset": {
+          "magnet_0": -0.1979737266063259,
+          "magnet_1": -0.6240197603479163,
+          "magnet_2": 0.1979737266063259,
+          "magnet_3": 0.6240197603479163
+        },
+        "mat_void": {
+          "HT": {
+            "Cp": 1,
+            "__class__": "MatHT",
+            "alpha": 0,
+            "lambda_x": 1,
+            "lambda_y": 1,
+            "lambda_z": 1
+          },
+          "__class__": "Material",
+          "desc": "Material description",
+          "eco": {
+            "__class__": "MatEconomical",
+            "cost_unit": 0.127,
+            "unit_name": "$"
+          },
+          "elec": {
+            "__class__": "MatElectrical",
+            "alpha": 0,
+            "epsr": 1,
+            "rho": 0
+          },
+          "is_isotropic": false,
+          "mag": {
+            "BH_curve": {
+              "__class__": "ImportMatrix",
+              "is_transpose": false
+            },
+            "Brm20": 0,
+            "LossData": {
+              "__class__": "ImportMatrix",
+              "is_transpose": false
+            },
+            "ModelBH": {
+              "Bmax": 2.31,
+              "Hmax": null,
+              "__class__": "ModelBH",
+              "delta": 100
+            },
+            "Wlam": 0,
+            "__class__": "MatMagnetics",
+            "alpha_Br": 0,
+            "is_BH_extrapolate": false,
+            "mur_lin": 1
+          },
+          "name": "Material",
+          "path": "",
+          "struct": {
+            "Ex": 215000000000.0,
+            "Ey": 215000000000.0,
+            "Ez": 80000000000,
+            "Gxy": 0,
+            "Gxz": 2000000000,
+            "Gyz": 2000000000,
+            "__class__": "MatStructural",
+            "nu_xy": 0.3,
+            "nu_xz": 0.03,
+            "nu_yz": 0.03,
+            "rho": 7650
+          }
+        },
+        "name": "inner_U4",
+        "surf_list": [
+          {
+            "__class__": "SurfLine",
+            "label": "HoleMag",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.06529766372679333+0.0017023368376102627j)",
+                "end": "(0.06678105016358282+0.00909703453244986j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06678105016358282+0.00909703453244986j)",
+                "end": "(0.06235462002374625+0.009984982451864048j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06235462002374625+0.009984982451864048j)",
+                "end": "(0.060871233586956765+0.00259028475702445j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.060871233586956765+0.00259028475702445j)",
+                "end": "(0.06529766372679333+0.0017023368376102627j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.06382614187526979+0.005843659644737155j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.06508846820365635+0.0006594948550046782j)",
+                "end": "(0.06529766372679333+0.0017023368376102627j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06529766372679333+0.0017023368376102627j)",
+                "end": "(0.060871233586956765+0.00259028475702445j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.060871233586956765+0.00259028475702445j)",
+                "end": "(0.060483914500884466+0.0006594948550046765j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.060483914500884466+0.0006594948550046765j)",
+                "end": "(0.06508846820365635+0.0006594948550046782j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.06293532000457272+0.001402902826161017j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.06678105016358282+0.00909703453244986j)",
+                "end": "(0.0669902456867198+0.010139876515055444j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.0669902456867198+0.010139876515055444j)",
+                "end": "(0.0627558829824327+0.011985282712155784j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.0627558829824327+0.011985282712155784j)",
+                "end": "(0.06235462002374625+0.009984982451864048j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06235462002374625+0.009984982451864048j)",
+                "end": "(0.06678105016358282+0.00909703453244986j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.06472044971412039+0.010301794052881284j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleMag",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.06840284334499155+0.012499535065124377j)",
+                "end": "(0.07530554857454998+0.02208669223276598j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07530554857454998+0.02208669223276598j)",
+                "end": "(0.07164177597406367+0.024724590188027196j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07164177597406367+0.024724590188027196j)",
+                "end": "(0.06473907074450524+0.015137433020385593j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06473907074450524+0.015137433020385593j)",
+                "end": "(0.06840284334499155+0.012499535065124377j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07002230965952762+0.01861206262657579j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.06742938491518204+0.011147500079944153j)",
+                "end": "(0.06840284334499155+0.012499535065124377j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06840284334499155+0.012499535065124377j)",
+                "end": "(0.06473907074450524+0.015137433020385593j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06473907074450524+0.015137433020385593j)",
+                "end": "(0.06319502221089494+0.01299290627704449j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06319502221089494+0.01299290627704449j)",
+                "end": "(0.06742938491518204+0.011147500079944153j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.06594158030389345+0.012944343610624654j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.07530554857454998+0.02208669223276598j)",
+                "end": "(0.0762790070043595+0.02343872721794621j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.0762790070043595+0.02343872721794621j)",
+                "end": "(0.07261523440387319+0.026076625173207423j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07261523440387319+0.026076625173207423j)",
+                "end": "(0.07164177597406367+0.024724590188027196j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07164177597406367+0.024724590188027196j)",
+                "end": "(0.07530554857454998+0.02208669223276598j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07396039148921159+0.024081658702986702j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleMag",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.060871233586956765-0.00259028475702445j)",
+                "end": "(0.06235462002374625-0.009984982451864048j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06235462002374625-0.009984982451864048j)",
+                "end": "(0.06678105016358282-0.00909703453244986j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06678105016358282-0.00909703453244986j)",
+                "end": "(0.06529766372679333-0.0017023368376102627j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06529766372679333-0.0017023368376102627j)",
+                "end": "(0.060871233586956765-0.00259028475702445j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.06382614187526979-0.005843659644737155j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.060483914500884466-0.0006594948550046765j)",
+                "end": "(0.060871233586956765-0.00259028475702445j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.060871233586956765-0.00259028475702445j)",
+                "end": "(0.06529766372679333-0.0017023368376102627j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06529766372679333-0.0017023368376102627j)",
+                "end": "(0.06508846820365635-0.0006594948550046782j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06508846820365635-0.0006594948550046782j)",
+                "end": "(0.060483914500884466-0.0006594948550046765j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.06293532000457272-0.001402902826161017j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.06235462002374625-0.009984982451864048j)",
+                "end": "(0.0627558829824327-0.011985282712155784j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.0627558829824327-0.011985282712155784j)",
+                "end": "(0.0669902456867198-0.010139876515055444j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.0669902456867198-0.010139876515055444j)",
+                "end": "(0.06678105016358282-0.00909703453244986j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06678105016358282-0.00909703453244986j)",
+                "end": "(0.06235462002374625-0.009984982451864048j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.06472044971412039-0.010301794052881284j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleMag",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.06473907074450524-0.015137433020385593j)",
+                "end": "(0.07164177597406367-0.024724590188027196j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07164177597406367-0.024724590188027196j)",
+                "end": "(0.07530554857454998-0.02208669223276598j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07530554857454998-0.02208669223276598j)",
+                "end": "(0.06840284334499155-0.012499535065124377j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06840284334499155-0.012499535065124377j)",
+                "end": "(0.06473907074450524-0.015137433020385593j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07002230965952762-0.01861206262657579j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.06319502221089494-0.01299290627704449j)",
+                "end": "(0.06473907074450524-0.015137433020385593j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06473907074450524-0.015137433020385593j)",
+                "end": "(0.06840284334499155-0.012499535065124377j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06840284334499155-0.012499535065124377j)",
+                "end": "(0.06742938491518204-0.011147500079944153j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.06742938491518204-0.011147500079944153j)",
+                "end": "(0.06319502221089494-0.01299290627704449j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.06594158030389345-0.012944343610624654j)"
+          },
+          {
+            "__class__": "SurfLine",
+            "label": "HoleVoid",
+            "line_list": [
+              {
+                "__class__": "Segment",
+                "begin": "(0.07164177597406367-0.024724590188027196j)",
+                "end": "(0.07261523440387319-0.026076625173207423j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07261523440387319-0.026076625173207423j)",
+                "end": "(0.0762790070043595-0.02343872721794621j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.0762790070043595-0.02343872721794621j)",
+                "end": "(0.07530554857454998-0.02208669223276598j)",
+                "prop_dict": null
+              },
+              {
+                "__class__": "Segment",
+                "begin": "(0.07530554857454998-0.02208669223276598j)",
+                "end": "(0.07164177597406367-0.024724590188027196j)",
+                "prop_dict": null
+              }
+            ],
+            "point_ref": "(0.07396039148921159-0.024081658702986702j)"
+          }
+        ]
+      }
+    ],
+    "is_internal": true,
+    "is_stator": false,
+    "mat_type": {
+      "HT": {
+        "Cp": 1,
+        "__class__": "MatHT",
+        "alpha": 0,
+        "lambda_x": 1,
+        "lambda_y": 1,
+        "lambda_z": 1
+      },
+      "__class__": "Material",
+      "desc": "Material description",
+      "eco": {
+        "__class__": "MatEconomical",
+        "cost_unit": 0.127,
+        "unit_name": "$"
+      },
+      "elec": {
+        "__class__": "MatElectrical",
+        "alpha": 0,
+        "epsr": 1,
+        "rho": 5e-07
+      },
+      "is_isotropic": true,
+      "mag": {
+        "BH_curve": {
+          "__class__": "ImportMatrixVal",
+          "is_transpose": false,
+          "value": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              9.973332831200139,
+              0.028260216616730716
+            ],
+            [
+              19.94364766871675,
+              0.07277758988766606
+            ],
+            [
+              23.50642102829953,
+              0.0899865928338277
+            ],
+            [
+              29.993121208028583,
+              0.1472656326761462
+            ],
+            [
+              34.63575906956447,
+              0.18604505075446093
+            ],
+            [
+              39.984016580784555,
+              0.27305758076365044
+            ],
+            [
+              41.86208572983502,
+              0.2824218059929642
+            ],
+            [
+              48.20617675781252,
+              0.3830188532038641
+            ],
+            [
+              50.089077678388904,
+              0.4448846833889501
+            ],
+            [
+              53.93358336103719,
+              0.48275429892341026
+            ],
+            [
+              59.43273146609042,
+              0.5845894263051606
+            ],
+            [
+              59.99306926321475,
+              0.6097649520739955
+            ],
+            [
+              66.39408203984166,
+              0.6834081409637807
+            ],
+            [
+              70.07067741231715,
+              0.7483701203886987
+            ],
+            [
+              74.12689046656831,
+              0.7844706039134678
+            ],
+            [
+              79.97949153818982,
+              0.8552087835056839
+            ],
+            [
+              84.83216630651594,
+              0.8909587202594659
+            ],
+            [
+              90.04933394066343,
+              0.9401184577264997
+            ],
+            [
+              98.45695333277924,
+              0.9940212607073254
+            ],
+            [
+              100.0056295191988,
+              1.0074763289019104
+            ],
+            [
+              117.39360076862741,
+              1.0914231797250822
+            ],
+            [
+              125.02563801217586,
+              1.1233775421263874
+            ],
+            [
+              149.98021876558346,
+              1.1937556419312179
+            ],
+            [
+              150.5840447608461,
+              1.1945432769211315
+            ],
+            [
+              175.1228790493891,
+              1.2418249990058166
+            ],
+            [
+              200.04663507008397,
+              1.2766454539853198
+            ],
+            [
+              220.6851066427028,
+              1.297951990048357
+            ],
+            [
+              250.1249518503366,
+              1.323216506035964
+            ],
+            [
+              350.31349175263875,
+              1.3747036258407104
+            ],
+            [
+              442.2897923246343,
+              1.4001621485746534
+            ],
+            [
+              499.72318528008645,
+              1.4143863761153268
+            ],
+            [
+              750.3086820561834,
+              1.4514508175655012
+            ],
+            [
+              998.8595516123671,
+              1.4774101079914852
+            ],
+            [
+              1248.5992106985539,
+              1.4980405650998134
+            ],
+            [
+              1292.5823671677608,
+              1.5020052596501023
+            ],
+            [
+              1504.5296464225607,
+              1.518057544993068
+            ],
+            [
+              2006.78851969124,
+              1.5481000989838765
+            ],
+            [
+              2499.014671812666,
+              1.5709278949354903
+            ],
+            [
+              3230.8517780709776,
+              1.6027396629006252
+            ],
+            [
+              4998.416592212433,
+              1.6673898575675792
+            ],
+            [
+              6342.581227034574,
+              1.709749523084255
+            ],
+            [
+              7503.893588451629,
+              1.7378547940053617
+            ],
+            [
+              9990.057628186296,
+              1.7938599419213603
+            ],
+            [
+              10003.194606050532,
+              1.7938599419213603
+            ],
+            [
+              10008.630884678356,
+              1.7938599419213603
+            ],
+            [
+              15035.134531489464,
+              1.8753747332454813
+            ],
+            [
+              19984.258773479054,
+              1.923484798874439
+            ],
+            [
+              24940.590716422877,
+              1.9530676790003834
+            ],
+            [
+              30000.0,
+              1.9670667244618911
+            ],
+            [
+              40000.0,
+              1.989134012480913
+            ],
+            [
+              50000.0,
+              2.0074459812160037
+            ],
+            [
+              60000.0,
+              2.0238617062176223
+            ],
+            [
+              70000.0,
+              2.0391869592323
+            ],
+            [
+              80000.0,
+              2.053827624216658
+            ],
+            [
+              90000.0,
+              2.068010386487073
+            ],
+            [
+              100000.0,
+              2.0818717978406336
+            ],
+            [
+              200000.0,
+              2.2133844839562107
+            ],
+            [
+              300000.0,
+              2.341005630379944
+            ],
+            [
+              400000.0,
+              2.467649522020325
+            ],
+            [
+              500000.0,
+              2.593901809218872
+            ],
+            [
+              600000.0,
+              2.7199580986599345
+            ],
+            [
+              700000.0,
+              2.8459023174706837
+            ],
+            [
+              800000.0,
+              2.9717764606525257
+            ],
+            [
+              900000.0,
+              3.0976038711920166
+            ],
+            [
+              1000000.0,
+              3.2233985604780426
+            ]
+          ]
+        },
+        "Brm20": 0,
+        "LossData": {
+          "__class__": "ImportMatrix",
+          "is_transpose": false
+        },
+        "ModelBH": {
+          "Bmax": 2.31,
+          "Hmax": null,
+          "__class__": "ModelBH",
+          "delta": 100
+        },
+        "Wlam": 0.00025,
+        "__class__": "MatMagnetics",
+        "alpha_Br": 0,
+        "is_BH_extrapolate": false,
+        "mur_lin": 2500
+      },
+      "name": "NO25",
+      "path": "",
+      "struct": {
+        "Ex": 215000000000.0,
+        "Ey": 215000000000.0,
+        "Ez": 80000000000,
+        "Gxy": 0,
+        "Gxz": 2000000000,
+        "Gyz": 2000000000,
+        "__class__": "MatStructural",
+        "nu_xy": 0.3,
+        "nu_xz": 0.03,
+        "nu_yz": 0.03,
+        "rho": 7600.0
+      }
+    },
+    "notch": [],
+    "skew": null,
+    "yoke": null
+  },
+  "shaft": {
+    "Drsh": 0.065,
+    "Lshaft": 0.116,
+    "__class__": "Shaft",
+    "mat_type": {
+      "HT": {
+        "Cp": 1,
+        "__class__": "MatHT",
+        "alpha": 0,
+        "lambda_x": 1,
+        "lambda_y": 1,
+        "lambda_z": 1
+      },
+      "__class__": "Material",
+      "desc": "Material description",
+      "eco": {
+        "__class__": "MatEconomical",
+        "cost_unit": 0.127,
+        "unit_name": "$"
+      },
+      "elec": {
+        "__class__": "MatElectrical",
+        "alpha": 0,
+        "epsr": 1,
+        "rho": 0
+      },
+      "is_isotropic": false,
+      "mag": {
+        "BH_curve": {
+          "__class__": "ImportMatrix",
+          "is_transpose": false
+        },
+        "Brm20": 0,
+        "LossData": {
+          "__class__": "ImportMatrix",
+          "is_transpose": false
+        },
+        "ModelBH": {
+          "Bmax": 2.31,
+          "Hmax": null,
+          "__class__": "ModelBH",
+          "delta": 100
+        },
+        "Wlam": 0,
+        "__class__": "MatMagnetics",
+        "alpha_Br": 0,
+        "is_BH_extrapolate": false,
+        "mur_lin": 1
+      },
+      "name": "Material",
+      "path": "",
+      "struct": {
+        "Ex": 215000000000.0,
+        "Ey": 215000000000.0,
+        "Ez": 80000000000,
+        "Gxy": 0,
+        "Gxz": 2000000000,
+        "Gyz": 2000000000,
+        "__class__": "MatStructural",
+        "nu_xy": 0.3,
+        "nu_xz": 0.03,
+        "nu_yz": 0.03,
+        "rho": 7650
+      }
+    }
+  },
+  "stator": {
+    "Kf1": 0.95,
+    "Ksfill": null,
+    "L1": 0.116,
+    "Nrvd": 0,
+    "Rext": 0.1175,
+    "Rint": 0.08177736202057999,
+    "Wrvd": 0,
+    "__class__": "LamSlotWind",
+    "axial_vent": [],
+    "bore": null,
+    "is_internal": false,
+    "is_stator": true,
+    "mat_type": {
+      "HT": {
+        "Cp": 1,
+        "__class__": "MatHT",
+        "alpha": 0,
+        "lambda_x": 1,
+        "lambda_y": 1,
+        "lambda_z": 1
+      },
+      "__class__": "Material",
+      "desc": "Material description",
+      "eco": {
+        "__class__": "MatEconomical",
+        "cost_unit": 0.127,
+        "unit_name": "$"
+      },
+      "elec": {
+        "__class__": "MatElectrical",
+        "alpha": 0,
+        "epsr": 1,
+        "rho": 5e-07
+      },
+      "is_isotropic": true,
+      "mag": {
+        "BH_curve": {
+          "__class__": "ImportMatrixVal",
+          "is_transpose": false,
+          "value": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              9.973332831200139,
+              0.028260216616730716
+            ],
+            [
+              19.94364766871675,
+              0.07277758988766606
+            ],
+            [
+              23.50642102829953,
+              0.0899865928338277
+            ],
+            [
+              29.993121208028583,
+              0.1472656326761462
+            ],
+            [
+              34.63575906956447,
+              0.18604505075446093
+            ],
+            [
+              39.984016580784555,
+              0.27305758076365044
+            ],
+            [
+              41.86208572983502,
+              0.2824218059929642
+            ],
+            [
+              48.20617675781252,
+              0.3830188532038641
+            ],
+            [
+              50.089077678388904,
+              0.4448846833889501
+            ],
+            [
+              53.93358336103719,
+              0.48275429892341026
+            ],
+            [
+              59.43273146609042,
+              0.5845894263051606
+            ],
+            [
+              59.99306926321475,
+              0.6097649520739955
+            ],
+            [
+              66.39408203984166,
+              0.6834081409637807
+            ],
+            [
+              70.07067741231715,
+              0.7483701203886987
+            ],
+            [
+              74.12689046656831,
+              0.7844706039134678
+            ],
+            [
+              79.97949153818982,
+              0.8552087835056839
+            ],
+            [
+              84.83216630651594,
+              0.8909587202594659
+            ],
+            [
+              90.04933394066343,
+              0.9401184577264997
+            ],
+            [
+              98.45695333277924,
+              0.9940212607073254
+            ],
+            [
+              100.0056295191988,
+              1.0074763289019104
+            ],
+            [
+              117.39360076862741,
+              1.0914231797250822
+            ],
+            [
+              125.02563801217586,
+              1.1233775421263874
+            ],
+            [
+              149.98021876558346,
+              1.1937556419312179
+            ],
+            [
+              150.5840447608461,
+              1.1945432769211315
+            ],
+            [
+              175.1228790493891,
+              1.2418249990058166
+            ],
+            [
+              200.04663507008397,
+              1.2766454539853198
+            ],
+            [
+              220.6851066427028,
+              1.297951990048357
+            ],
+            [
+              250.1249518503366,
+              1.323216506035964
+            ],
+            [
+              350.31349175263875,
+              1.3747036258407104
+            ],
+            [
+              442.2897923246343,
+              1.4001621485746534
+            ],
+            [
+              499.72318528008645,
+              1.4143863761153268
+            ],
+            [
+              750.3086820561834,
+              1.4514508175655012
+            ],
+            [
+              998.8595516123671,
+              1.4774101079914852
+            ],
+            [
+              1248.5992106985539,
+              1.4980405650998134
+            ],
+            [
+              1292.5823671677608,
+              1.5020052596501023
+            ],
+            [
+              1504.5296464225607,
+              1.518057544993068
+            ],
+            [
+              2006.78851969124,
+              1.5481000989838765
+            ],
+            [
+              2499.014671812666,
+              1.5709278949354903
+            ],
+            [
+              3230.8517780709776,
+              1.6027396629006252
+            ],
+            [
+              4998.416592212433,
+              1.6673898575675792
+            ],
+            [
+              6342.581227034574,
+              1.709749523084255
+            ],
+            [
+              7503.893588451629,
+              1.7378547940053617
+            ],
+            [
+              9990.057628186296,
+              1.7938599419213603
+            ],
+            [
+              10003.194606050532,
+              1.7938599419213603
+            ],
+            [
+              10008.630884678356,
+              1.7938599419213603
+            ],
+            [
+              15035.134531489464,
+              1.8753747332454813
+            ],
+            [
+              19984.258773479054,
+              1.923484798874439
+            ],
+            [
+              24940.590716422877,
+              1.9530676790003834
+            ],
+            [
+              30000.0,
+              1.9670667244618911
+            ],
+            [
+              40000.0,
+              1.989134012480913
+            ],
+            [
+              50000.0,
+              2.0074459812160037
+            ],
+            [
+              60000.0,
+              2.0238617062176223
+            ],
+            [
+              70000.0,
+              2.0391869592323
+            ],
+            [
+              80000.0,
+              2.053827624216658
+            ],
+            [
+              90000.0,
+              2.068010386487073
+            ],
+            [
+              100000.0,
+              2.0818717978406336
+            ],
+            [
+              200000.0,
+              2.2133844839562107
+            ],
+            [
+              300000.0,
+              2.341005630379944
+            ],
+            [
+              400000.0,
+              2.467649522020325
+            ],
+            [
+              500000.0,
+              2.593901809218872
+            ],
+            [
+              600000.0,
+              2.7199580986599345
+            ],
+            [
+              700000.0,
+              2.8459023174706837
+            ],
+            [
+              800000.0,
+              2.9717764606525257
+            ],
+            [
+              900000.0,
+              3.0976038711920166
+            ],
+            [
+              1000000.0,
+              3.2233985604780426
+            ]
+          ]
+        },
+        "Brm20": 0,
+        "LossData": {
+          "__class__": "ImportMatrix",
+          "is_transpose": false
+        },
+        "ModelBH": {
+          "Bmax": 2.31,
+          "Hmax": null,
+          "__class__": "ModelBH",
+          "delta": 100
+        },
+        "Wlam": 0.00025,
+        "__class__": "MatMagnetics",
+        "alpha_Br": 0,
+        "is_BH_extrapolate": false,
+        "mur_lin": 2500
+      },
+      "name": "NO25",
+      "path": "",
+      "struct": {
+        "Ex": 215000000000.0,
+        "Ey": 215000000000.0,
+        "Ez": 80000000000,
+        "Gxy": 0,
+        "Gxz": 2000000000,
+        "Gyz": 2000000000,
+        "__class__": "MatStructural",
+        "nu_xy": 0.3,
+        "nu_xz": 0.03,
+        "nu_yz": 0.03,
+        "rho": 7600.0
+      }
+    },
+    "notch": [],
+    "skew": null,
+    "slot": {
+      "H0": 0.0010991580916744621,
+      "H1": 0.0010991580916744621,
+      "H1_is_rad": false,
+      "H2": 0.012272366690391015,
+      "W0": 0.0021983161833489242,
+      "W1": 0.0030714949680877993,
+      "W2": 0.004142121201203023,
+      "Zs": 72,
+      "__class__": "SlotW21",
+      "is_bore": true,
+      "wedge_mat": null
+    },
+    "winding": {
+      "Lewout": 0.0677522072807443,
+      "Nlayer": 2,
+      "Npcp": 8,
+      "Nslot_shift_wind": 0,
+      "Ntcoil": 11,
+      "__class__": "Winding",
+      "coil_pitch": 8,
+      "conductor": {
+        "Kwoh": 0.5,
+        "Nwppc": 1,
+        "Wins_cond": 0.0011882643320685034,
+        "Wins_wire": 5e-05,
+        "Wwire": 0.0009332733322334814,
+        "__class__": "CondType12",
+        "cond_mat": {
+          "HT": {
+            "Cp": 1,
+            "__class__": "MatHT",
+            "alpha": 0,
+            "lambda_x": 1,
+            "lambda_y": 1,
+            "lambda_z": 1
+          },
+          "__class__": "Material",
+          "desc": "Material description",
+          "eco": {
+            "__class__": "MatEconomical",
+            "cost_unit": 0.127,
+            "unit_name": "$"
+          },
+          "elec": {
+            "__class__": "MatElectrical",
+            "alpha": 0.0038,
+            "epsr": 1,
+            "rho": 1.724137931034483e-08
+          },
+          "is_isotropic": true,
+          "mag": {
+            "BH_curve": {
+              "__class__": "ImportMatrix",
+              "is_transpose": false
+            },
+            "Brm20": 0,
+            "LossData": {
+              "__class__": "ImportMatrix",
+              "is_transpose": false
+            },
+            "ModelBH": {
+              "Bmax": 2.31,
+              "Hmax": null,
+              "__class__": "ModelBH",
+              "delta": 100
+            },
+            "Wlam": 0,
+            "__class__": "MatMagnetics",
+            "alpha_Br": 0,
+            "is_BH_extrapolate": false,
+            "mur_lin": 1
+          },
+          "name": "Copper_Maxwell",
+          "path": "",
+          "struct": {
+            "Ex": 215000000000.0,
+            "Ey": 215000000000.0,
+            "Ez": 80000000000,
+            "Gxy": 0,
+            "Gxz": 2000000000,
+            "Gyz": 2000000000,
+            "__class__": "MatStructural",
+            "nu_xy": 0.3,
+            "nu_xz": 0.03,
+            "nu_yz": 0.03,
+            "rho": 8940
+          }
+        },
+        "ins_mat": {
+          "HT": {
+            "Cp": 1,
+            "__class__": "MatHT",
+            "alpha": 0,
+            "lambda_x": 1,
+            "lambda_y": 1,
+            "lambda_z": 1
+          },
+          "__class__": "Material",
+          "desc": "Material description",
+          "eco": {
+            "__class__": "MatEconomical",
+            "cost_unit": 0.127,
+            "unit_name": "$"
+          },
+          "elec": {
+            "__class__": "MatElectrical",
+            "alpha": 0,
+            "epsr": 1,
+            "rho": 0
+          },
+          "is_isotropic": false,
+          "mag": {
+            "BH_curve": {
+              "__class__": "ImportMatrix",
+              "is_transpose": false
+            },
+            "Brm20": 0,
+            "LossData": {
+              "__class__": "ImportMatrix",
+              "is_transpose": false
+            },
+            "ModelBH": {
+              "Bmax": 2.31,
+              "Hmax": null,
+              "__class__": "ModelBH",
+              "delta": 100
+            },
+            "Wlam": 0,
+            "__class__": "MatMagnetics",
+            "alpha_Br": 0,
+            "is_BH_extrapolate": false,
+            "mur_lin": 1
+          },
+          "name": "Material",
+          "path": "",
+          "struct": {
+            "Ex": 215000000000.0,
+            "Ey": 215000000000.0,
+            "Ez": 80000000000,
+            "Gxy": 0,
+            "Gxz": 2000000000,
+            "Gyz": 2000000000,
+            "__class__": "MatStructural",
+            "nu_xy": 0.3,
+            "nu_xz": 0.03,
+            "nu_yz": 0.03,
+            "rho": 7650
+          }
+        }
+      },
+      "dual_tri_phase_shift": null,
+      "end_winding": {
+        "Lew_enforced": 0,
+        "__class__": "EndWinding"
+      },
+      "is_aper_a": true,
+      "is_change_layer": false,
+      "is_permute_B_C": false,
+      "is_reverse_layer": false,
+      "is_reverse_wind": false,
+      "is_wye": true,
+      "p": 4,
+      "per_a": 8,
+      "qs": 3,
+      "type_connection": 0,
+      "wind_mat": [
+        [
+          [
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              0.0,
+              -11.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              0.0,
+              11.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              -11.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ],
+            [
+              0.0,
+              -11.0,
+              0.0
+            ]
+          ]
+        ]
+      ]
+    },
+    "yoke": null
+  },
+  "type_machine": 1
+}
